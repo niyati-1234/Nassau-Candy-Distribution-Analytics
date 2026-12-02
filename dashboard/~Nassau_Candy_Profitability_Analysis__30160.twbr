@@ -1,0 +1,2620 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1022.1645                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='ba68601a9db26cc9131bbc7cc0ca1cc34600203c38174697b42b6bccf3a84bed' _.fcp.WorkbookFingerprinting.true...creator-author-id='ba68601a9db26cc9131bbc7cc0ca1cc34600203c38174697b42b6bccf3a84bed' _.fcp.WorkbookFingerprinting.true...creator-license-type='public' _.fcp.WorkbookFingerprinting.true...creator-machine-id='44588473b06b239bfbb11a9af01e7a05361180cbd9b8184b10c160b0ab6d29d2' _.fcp.WorkbookFingerprinting.true...license-type='public' _.fcp.WorkbookFingerprinting.true...machine-id='44588473b06b239bfbb11a9af01e7a05361180cbd9b8184b10c160b0ab6d29d2' original-version='18.1' source-build='2026.3.0 (20263.26.1022.1645)' source-platform='win' version='18.1' xml:base='https://public.tableau.com' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+    <WorksheetBackgroundTransparency />
+  </document-format-change-manifest>
+  <repository-location id='Project-1NassauCandyBusinessProfitabilityAnalysis' path='/workbooks' revision='1.0' />
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Nassau_Candy_Tableau' inline='true' name='federated.13cr8ow1yt4iht1fcjp1107dnsgd' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Nassau_Candy_Tableau' name='textscan.1k729se056bndt13sk2731qh9hy1'>
+            <connection class='textscan' directory='C:/Users/niyati2807/Desktop/Nassau_Candy_Project/data/processed' filename='Nassau_Candy_Tableau.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1k729se056bndt13sk2731qh9hy1' name='Nassau_Candy_Tableau.csv' table='[Nassau_Candy_Tableau#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='integer' name='Row ID' ordinal='0' />
+            <column datatype='string' name='Order ID' ordinal='1' />
+            <column datatype='date' name='Order Date' ordinal='2' />
+            <column datatype='date' name='Ship Date' ordinal='3' />
+            <column datatype='string' name='Ship Mode' ordinal='4' />
+            <column datatype='integer' name='Customer ID' ordinal='5' />
+            <column datatype='string' name='Country/Region' ordinal='6' />
+            <column datatype='string' name='City' ordinal='7' />
+            <column datatype='string' name='State/Province' ordinal='8' />
+            <column datatype='integer' name='Postal Code' ordinal='9' />
+            <column datatype='string' name='Division' ordinal='10' />
+            <column datatype='string' name='Region' ordinal='11' />
+            <column datatype='string' name='Product ID' ordinal='12' />
+            <column datatype='string' name='Product Name' ordinal='13' />
+            <column datatype='real' name='Sales' ordinal='14' />
+            <column datatype='integer' name='Units' ordinal='15' />
+            <column datatype='real' name='Gross Profit' ordinal='16' />
+            <column datatype='real' name='Cost' ordinal='17' />
+            <column datatype='real' name='Gross Margin' ordinal='18' />
+            <column datatype='real' name='Profit per Unit' ordinal='19' />
+            <column datatype='real' name='Cost Ratio' ordinal='20' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Nassau_Candy_Tableau.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Row ID</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Row ID]</local-name>
+            <parent-name>[Nassau_Candy_Tableau.csv]</parent-name>
+            <remote-alias>Row ID</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Order ID</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Order ID]</local-name>
+            <parent-name>[Nassau_Candy_Tableau.csv]</parent-name>
+            <remote-alias>Order ID</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Order Date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[Order Date]</local-name>
+            <parent-name>[Nassau_Candy_Tableau.csv]</parent-name>
+            <remote-alias>Order Date</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Ship Date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[Ship Date]</local-name>
+            <parent-name>[Nassau_Candy_Tableau.csv]</parent-name>
+            <remote-alias>Ship Date</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Ship Mode</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Ship Mode]</local-name>
+            <parent-name>[Nassau_Candy_Tableau.csv]</parent-name>
+            <remote-alias>Ship Mode</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Customer ID</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Customer ID]</local-name>
+            <parent-name>[Nassau_Candy_Tableau.csv]</parent-name>
+            <remote-alias>Customer ID</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Country/Region</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Country/Region]</local-name>
+            <parent-name>[Nassau_Candy_Tableau.csv]</parent-name>
+            <remote-alias>Country/Region</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>City</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[City]</local-name>
+            <parent-name>[Nassau_Candy_Tableau.csv]</parent-name>
+            <remote-alias>City</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>State/Province</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[State/Province]</local-name>
+            <parent-name>[Nassau_Candy_Tableau.csv]</parent-name>
+            <remote-alias>State/Province</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Postal Code</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Postal Code]</local-name>
+            <parent-name>[Nassau_Candy_Tableau.csv]</parent-name>
+            <remote-alias>Postal Code</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Division</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Division]</local-name>
+            <parent-name>[Nassau_Candy_Tableau.csv]</parent-name>
+            <remote-alias>Division</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Region</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Region]</local-name>
+            <parent-name>[Nassau_Candy_Tableau.csv]</parent-name>
+            <remote-alias>Region</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Product ID</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Product ID]</local-name>
+            <parent-name>[Nassau_Candy_Tableau.csv]</parent-name>
+            <remote-alias>Product ID</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Product Name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Product Name]</local-name>
+            <parent-name>[Nassau_Candy_Tableau.csv]</parent-name>
+            <remote-alias>Product Name</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Sales</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Sales]</local-name>
+            <parent-name>[Nassau_Candy_Tableau.csv]</parent-name>
+            <remote-alias>Sales</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Units</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Units]</local-name>
+            <parent-name>[Nassau_Candy_Tableau.csv]</parent-name>
+            <remote-alias>Units</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Gross Profit</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Gross Profit]</local-name>
+            <parent-name>[Nassau_Candy_Tableau.csv]</parent-name>
+            <remote-alias>Gross Profit</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Cost</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Cost]</local-name>
+            <parent-name>[Nassau_Candy_Tableau.csv]</parent-name>
+            <remote-alias>Cost</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Gross Margin</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Gross Margin]</local-name>
+            <parent-name>[Nassau_Candy_Tableau.csv]</parent-name>
+            <remote-alias>Gross Margin</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Profit per Unit</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Profit per Unit]</local-name>
+            <parent-name>[Nassau_Candy_Tableau.csv]</parent-name>
+            <remote-alias>Profit per Unit</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Cost Ratio</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Cost Ratio]</local-name>
+            <parent-name>[Nassau_Candy_Tableau.csv]</parent-name>
+            <remote-alias>Cost Ratio</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Gross Margin %' datatype='real' name='[Calculation_2072583711211520]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([Gross Profit]) / SUM([Sales])' />
+      </column>
+      <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+      <column datatype='string' name='[Country/Region]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column datatype='integer' name='[Customer ID]' role='dimension' type='ordinal' />
+      <column datatype='string' name='[Division]' role='dimension' type='nominal' />
+      <column aggregation='Sum' datatype='integer' default-format='*00000' name='[Postal Code]' role='dimension' semantic-role='[ZipCode].[Name]' type='ordinal' />
+      <column datatype='string' name='[Product Name]' role='dimension' type='nominal' />
+      <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+      <column datatype='integer' name='[Row ID]' role='dimension' type='ordinal' />
+      <column datatype='string' name='[State/Province]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='Nassau_Candy_Tableau.csv' datatype='table' name='[__tableau_internal_object_id__].[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]' role='measure' type='quantitative' />
+      <column-instance column='[Division]' derivation='None' name='[none:Division:nk]' pivot='key' type='nominal' />
+      <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+      <group caption='Action (Product Name)' hidden='true' name='[Action (Product Name)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[Product Name]' />
+        </groupfilter>
+      </group>
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='Data/TableauTemp/#TableauTemp_1jpegu40ce5ayv1gqmw1d1sf454h.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/02/2026 04:09:41 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Row ID</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Row ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Row ID</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Nassau_Candy_Tableau.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>10194</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Order ID</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Order ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Order ID</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Nassau_Candy_Tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5376</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Order Date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[Order Date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Order Date</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Nassau_Candy_Tableau.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>928</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Ship Date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[Ship Date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Ship Date</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Nassau_Candy_Tableau.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>1478</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Ship Mode</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Ship Mode]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Ship Mode</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Nassau_Candy_Tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Customer ID</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Customer ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Customer ID</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Nassau_Candy_Tableau.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3468</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Country/Region</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Country/Region]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Country/Region</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Nassau_Candy_Tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>City</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[City]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>City</remote-alias>
+              <ordinal>7</ordinal>
+              <family>Nassau_Candy_Tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>600</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>State/Province</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[State/Province]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>State/Province</remote-alias>
+              <ordinal>8</ordinal>
+              <family>Nassau_Candy_Tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>60</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Postal Code</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Postal Code]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Postal Code</remote-alias>
+              <ordinal>9</ordinal>
+              <family>Nassau_Candy_Tableau.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>709</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Division</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Division]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Division</remote-alias>
+              <ordinal>10</ordinal>
+              <family>Nassau_Candy_Tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Region</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Region]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Region</remote-alias>
+              <ordinal>11</ordinal>
+              <family>Nassau_Candy_Tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Product ID</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Product ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Product ID</remote-alias>
+              <ordinal>12</ordinal>
+              <family>Nassau_Candy_Tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>13</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Product Name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Product Name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Product Name</remote-alias>
+              <ordinal>13</ordinal>
+              <family>Nassau_Candy_Tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>13</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Sales</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Sales]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Sales</remote-alias>
+              <ordinal>14</ordinal>
+              <family>Nassau_Candy_Tableau.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>89</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Units</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Units]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Units</remote-alias>
+              <ordinal>15</ordinal>
+              <family>Nassau_Candy_Tableau.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>14</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Gross Profit</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Gross Profit]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Gross Profit</remote-alias>
+              <ordinal>16</ordinal>
+              <family>Nassau_Candy_Tableau.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>118</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Cost</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Cost]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Cost</remote-alias>
+              <ordinal>17</ordinal>
+              <family>Nassau_Candy_Tableau.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>95</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Gross Margin</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Gross Margin]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Gross Margin</remote-alias>
+              <ordinal>18</ordinal>
+              <family>Nassau_Candy_Tableau.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>19</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Profit per Unit</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Profit per Unit]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Profit per Unit</remote-alias>
+              <ordinal>19</ordinal>
+              <family>Nassau_Candy_Tableau.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>17</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Cost Ratio</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Cost Ratio]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Cost Ratio</remote-alias>
+              <ordinal>20</ordinal>
+              <family>Nassau_Candy_Tableau.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>20</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Division:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;Chocolate&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Sugar&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Other&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:Region:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;Atlantic&quot;</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>&quot;Pacific&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Interior&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Gulf&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Nassau_Candy_Tableau.csv' id='Nassau_Candy_Tableau.csv_46480DEE06DD4377ACC1D75F189EDAAA'>
+            <properties context=''>
+              <relation connection='textscan.1k729se056bndt13sk2731qh9hy1' name='Nassau_Candy_Tableau.csv' table='[Nassau_Candy_Tableau#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='integer' name='Row ID' ordinal='0' />
+                  <column datatype='string' name='Order ID' ordinal='1' />
+                  <column datatype='date' name='Order Date' ordinal='2' />
+                  <column datatype='date' name='Ship Date' ordinal='3' />
+                  <column datatype='string' name='Ship Mode' ordinal='4' />
+                  <column datatype='integer' name='Customer ID' ordinal='5' />
+                  <column datatype='string' name='Country/Region' ordinal='6' />
+                  <column datatype='string' name='City' ordinal='7' />
+                  <column datatype='string' name='State/Province' ordinal='8' />
+                  <column datatype='integer' name='Postal Code' ordinal='9' />
+                  <column datatype='string' name='Division' ordinal='10' />
+                  <column datatype='string' name='Region' ordinal='11' />
+                  <column datatype='string' name='Product ID' ordinal='12' />
+                  <column datatype='string' name='Product Name' ordinal='13' />
+                  <column datatype='real' name='Sales' ordinal='14' />
+                  <column datatype='integer' name='Units' ordinal='15' />
+                  <column datatype='real' name='Gross Profit' ordinal='16' />
+                  <column datatype='real' name='Cost' ordinal='17' />
+                  <column datatype='real' name='Gross Margin' ordinal='18' />
+                  <column datatype='real' name='Profit per Unit' ordinal='19' />
+                  <column datatype='real' name='Cost Ratio' ordinal='20' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <shared-views>
+    <shared-view name='federated.13cr8ow1yt4iht1fcjp1107dnsgd'>
+      <datasources>
+        <datasource caption='Nassau_Candy_Tableau' name='federated.13cr8ow1yt4iht1fcjp1107dnsgd' />
+      </datasources>
+      <datasource-dependencies datasource='federated.13cr8ow1yt4iht1fcjp1107dnsgd'>
+        <column datatype='string' name='[Division]' role='dimension' type='nominal' />
+        <column datatype='real' name='[Gross Profit]' role='measure' type='quantitative' />
+        <column datatype='string' name='[Product Name]' role='dimension' type='nominal' />
+        <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+        <column-instance column='[Division]' derivation='None' name='[none:Division:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Product Name]' derivation='None' name='[none:Product Name:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <filter class='categorical' column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]'>
+        <groupfilter function='level-members' level='[none:Division:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+      </filter>
+      <filter class='categorical' column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Product Name:nk]'>
+        <groupfilter count='10' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+          <groupfilter direction='DESC' expression='SUM([Gross Profit])' function='order' user:ui-marker='order'>
+            <groupfilter function='level-members' level='[none:Product Name:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </groupfilter>
+        </groupfilter>
+      </filter>
+      <filter class='categorical' column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Region:nk]'>
+        <groupfilter function='level-members' level='[none:Region:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+      </filter>
+    </shared-view>
+  </shared-views>
+  <actions>
+    <action caption='Filter 1 (generated)' name='[Action1_484D018D84EB4E64978C1A6C4C6CF72C]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='01 - Profitability Overview' type='sheet' worksheet='Top 10 Products by Gross Profit' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='01 - Profitability Overview' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='Division Gross Margin'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Nassau_Candy_Tableau' name='federated.13cr8ow1yt4iht1fcjp1107dnsgd' />
+          </datasources>
+          <datasource-dependencies datasource='federated.13cr8ow1yt4iht1fcjp1107dnsgd'>
+            <column caption='Gross Margin %' datatype='real' name='[Calculation_2072583711211520]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([Gross Profit]) / SUM([Sales])' />
+            </column>
+            <column datatype='string' name='[Division]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Gross Profit]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Product Name]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Sales]' role='measure' type='quantitative' />
+            <column-instance column='[Division]' derivation='None' name='[none:Division:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Product Name]' derivation='None' name='[none:Product Name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_2072583711211520]' derivation='User' name='[usr:Calculation_2072583711211520:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[usr:Calculation_2072583711211520:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Region:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Product Name:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='font-weight' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]' value='bold' />
+            <format attr='font-size' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]' value='10' />
+            <format attr='color' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]' value='#1b1b1b' />
+            <format attr='text-format' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[usr:Calculation_2072583711211520:qk]' value='p0.00%' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[usr:Calculation_2072583711211520:qk]' value='p0%' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]' />
+              <text column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[usr:Calculation_2072583711211520:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]</rows>
+        <cols>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[usr:Calculation_2072583711211520:qk]</cols>
+      </table>
+      <simple-id uuid='{15B4BC5B-3DBD-40C6-91E8-1540C48F2253}' />
+    </worksheet>
+    <worksheet name='Division Gross Profit'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Nassau_Candy_Tableau' name='federated.13cr8ow1yt4iht1fcjp1107dnsgd' />
+          </datasources>
+          <datasource-dependencies datasource='federated.13cr8ow1yt4iht1fcjp1107dnsgd'>
+            <column datatype='string' name='[Division]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Gross Profit]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Product Name]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column-instance column='[Division]' derivation='None' name='[none:Division:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Product Name]' derivation='None' name='[none:Product Name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gross Profit]' derivation='Sum' name='[sum:Gross Profit:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Region:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Product Name:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]' value='n#,##0.00;-#,##0.00' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]' />
+              <text column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]</rows>
+        <cols>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]</cols>
+      </table>
+      <simple-id uuid='{501B3A85-7B42-4136-A170-E518980F8174}' />
+    </worksheet>
+    <worksheet name='Division Performance Summary'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Nassau_Candy_Tableau' name='federated.13cr8ow1yt4iht1fcjp1107dnsgd' />
+          </datasources>
+          <datasource-dependencies datasource='federated.13cr8ow1yt4iht1fcjp1107dnsgd'>
+            <column caption='Gross Margin %' datatype='real' name='[Calculation_2072583711211520]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([Gross Profit]) / SUM([Sales])' />
+            </column>
+            <column datatype='string' name='[Division]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Gross Profit]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Product Name]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Sales]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Units]' role='measure' type='quantitative' />
+            <column-instance column='[Division]' derivation='None' name='[none:Division:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Product Name]' derivation='None' name='[none:Product Name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gross Profit]' derivation='Sum' name='[sum:Gross Profit:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Sales]' derivation='Sum' name='[sum:Sales:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Units]' derivation='Sum' name='[sum:Units:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_2072583711211520]' derivation='User' name='[usr:Calculation_2072583711211520:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Region:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Product Name:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[usr:Calculation_2072583711211520:qk]' value='p0.00%' />
+            <format attr='text-format' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Sales:qk]' value='n#,##0.00;-#,##0.00' />
+            <format attr='text-format' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]' value='n#,##0.00;-#,##0.00' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Sales:qk]' />
+              <text column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]' />
+              <text column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[usr:Calculation_2072583711211520:qk]' />
+              <text column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Units:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run>Sales   </run>
+                <run bold='true'><![CDATA[<[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Sales:qk]>]]></run>
+                <run>&#10;Gross Profit     </run>
+                <run bold='true'><![CDATA[<[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]>]]></run>
+                <run>&#10;Gross Margin Perc      </run>
+                <run bold='true'><![CDATA[<[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[usr:Calculation_2072583711211520:qk]>]]></run>
+                <run>&#10;Units           </run>
+                <run bold='true'><![CDATA[<[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Units:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{06BA2362-552C-4F08-B029-04A99BD9691D}' />
+    </worksheet>
+    <worksheet name='Division Revenue'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Nassau_Candy_Tableau' name='federated.13cr8ow1yt4iht1fcjp1107dnsgd' />
+          </datasources>
+          <datasource-dependencies datasource='federated.13cr8ow1yt4iht1fcjp1107dnsgd'>
+            <column datatype='string' name='[Division]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Gross Profit]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Product Name]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Sales]' role='measure' type='quantitative' />
+            <column-instance column='[Division]' derivation='None' name='[none:Division:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Product Name]' derivation='None' name='[none:Product Name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Sales]' derivation='Sum' name='[sum:Sales:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Sales:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Region:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Product Name:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Sales:qk]' value='n#,##0.00;-#,##0.00' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]' />
+              <text column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Sales:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]</rows>
+        <cols>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Sales:qk]</cols>
+      </table>
+      <simple-id uuid='{B33B4738-1162-4F0B-AB50-6B58B01A6569}' />
+    </worksheet>
+    <worksheet name='Gross Margin vs Gross Profit'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#1b1b1b'>Product Profitability: Margin vs Gross Profit</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Nassau_Candy_Tableau' name='federated.13cr8ow1yt4iht1fcjp1107dnsgd' />
+          </datasources>
+          <datasource-dependencies datasource='federated.13cr8ow1yt4iht1fcjp1107dnsgd'>
+            <column caption='Gross Margin %' datatype='real' name='[Calculation_2072583711211520]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([Gross Profit]) / SUM([Sales])' />
+            </column>
+            <column datatype='string' name='[Division]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Gross Profit]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Product Name]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Sales]' role='measure' type='quantitative' />
+            <column-instance column='[Division]' derivation='None' name='[none:Division:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Product Name]' derivation='None' name='[none:Product Name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gross Profit]' derivation='Sum' name='[sum:Gross Profit:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_2072583711211520]' derivation='User' name='[usr:Calculation_2072583711211520:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Region:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Product Name:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[usr:Calculation_2072583711211520:qk]' value='p0.00%' />
+            <format attr='text-format' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]' value='n#,##0.00;-#,##0.00' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]' />
+              <size column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]' />
+              <text column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Product Name:nk]' />
+              <lod column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Product Name:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]</rows>
+        <cols>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[usr:Calculation_2072583711211520:qk]</cols>
+      </table>
+      <simple-id uuid='{47ABED3D-9F8E-469D-A707-E6824DE591CE}' />
+    </worksheet>
+    <worksheet name='KPI - Gross Margin'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Nassau_Candy_Tableau' name='federated.13cr8ow1yt4iht1fcjp1107dnsgd' />
+          </datasources>
+          <datasource-dependencies datasource='federated.13cr8ow1yt4iht1fcjp1107dnsgd'>
+            <column caption='Gross Margin %' datatype='real' name='[Calculation_2072583711211520]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([Gross Profit]) / SUM([Sales])' />
+            </column>
+            <column datatype='string' name='[Division]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Gross Profit]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Product Name]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Sales]' role='measure' type='quantitative' />
+            <column-instance column='[Division]' derivation='None' name='[none:Division:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Product Name]' derivation='None' name='[none:Product Name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_2072583711211520]' derivation='User' name='[usr:Calculation_2072583711211520:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Region:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Product Name:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[usr:Calculation_2072583711211520:qk]' value='p0.00%' />
+            <format attr='text-align' data-class='total' value='center' />
+            <format attr='vertical-align' data-class='total' value='center' />
+            <format attr='font-weight' data-class='subtotal' value='bold' />
+            <format attr='wrap' data-class='subtotal' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[usr:Calculation_2072583711211520:qk]' value='auto' />
+            <format attr='vertical-align' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[usr:Calculation_2072583711211520:qk]' value='auto' />
+            <format attr='text-align' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[usr:Calculation_2072583711211520:qk]' value='center' />
+            <format attr='font-weight' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[usr:Calculation_2072583711211520:qk]' value='bold' />
+            <format attr='color' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[usr:Calculation_2072583711211520:qk]' value='#1b1b1b' />
+            <format attr='font-size' data-class='subtotal' value='22' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-align' value='center' />
+            <format attr='vertical-align' value='center' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='12' />
+            <format attr='color' value='#59a14f' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[usr:Calculation_2072583711211520:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{90563D99-65AE-4BAE-BC8D-8882300990F0}' />
+    </worksheet>
+    <worksheet name='KPI - Gross Profit'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Nassau_Candy_Tableau' name='federated.13cr8ow1yt4iht1fcjp1107dnsgd' />
+          </datasources>
+          <datasource-dependencies datasource='federated.13cr8ow1yt4iht1fcjp1107dnsgd'>
+            <column datatype='string' name='[Division]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Gross Profit]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Product Name]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column-instance column='[Division]' derivation='None' name='[none:Division:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Product Name]' derivation='None' name='[none:Product Name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gross Profit]' derivation='Sum' name='[sum:Gross Profit:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Region:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Product Name:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='height' value='20' />
+            <format attr='text-format' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]' value='n#,##0.00;-#,##0.00' />
+            <format attr='font-weight' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]' value='bold' />
+            <format attr='color' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]' value='#1b1b1b' />
+            <format attr='text-align' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]' value='center' />
+            <format attr='font-size' data-class='subtotal' value='22' />
+            <format attr='font-weight' data-class='subtotal' value='bold' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='font-size' value='12' />
+            <format attr='color' value='#b6992d' />
+            <format attr='font-weight' value='bold' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{F6C709E4-818B-418C-8834-884BA54AE4F1}' />
+    </worksheet>
+    <worksheet name='KPI - Products'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Nassau_Candy_Tableau' name='federated.13cr8ow1yt4iht1fcjp1107dnsgd' />
+          </datasources>
+          <datasource-dependencies datasource='federated.13cr8ow1yt4iht1fcjp1107dnsgd'>
+            <column datatype='string' name='[Division]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Gross Profit]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Product ID]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Product Name]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column-instance column='[Product ID]' derivation='CountD' name='[ctd:Product ID:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Division]' derivation='None' name='[none:Division:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Product Name]' derivation='None' name='[none:Product Name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Region:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Product Name:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[ctd:Product ID:qk]' value='center' />
+            <format attr='font-weight' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[ctd:Product ID:qk]' value='bold' />
+            <format attr='color' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[ctd:Product ID:qk]' value='#1b1b1b' />
+            <format attr='font-weight' data-class='subtotal' value='bold' />
+            <format attr='font-size' data-class='subtotal' value='22' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='12' />
+            <format attr='color' value='#f28e2b' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[ctd:Product ID:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{D2551068-6EEE-4624-9D6B-62EDC081330A}' />
+    </worksheet>
+    <worksheet name='KPI - Total Revenue'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Nassau_Candy_Tableau' name='federated.13cr8ow1yt4iht1fcjp1107dnsgd' />
+          </datasources>
+          <datasource-dependencies datasource='federated.13cr8ow1yt4iht1fcjp1107dnsgd'>
+            <column datatype='string' name='[Division]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Gross Profit]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Product Name]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Sales]' role='measure' type='quantitative' />
+            <column-instance column='[Division]' derivation='None' name='[none:Division:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Product Name]' derivation='None' name='[none:Product Name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Sales]' derivation='Sum' name='[sum:Sales:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Region:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Product Name:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Sales:qk]' value='n#,##0.00;-#,##0.00' />
+            <format attr='font-weight' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Sales:qk]' value='bold' />
+            <format attr='color' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Sales:qk]' value='#1b1b1b' />
+            <format attr='text-align' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Sales:qk]' value='center' />
+            <format attr='font-weight' data-class='subtotal' value='bold' />
+            <format attr='font-size' data-class='subtotal' value='22' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='font-size' value='12' />
+            <format attr='color' value='#4e79a7' />
+            <format attr='font-weight' value='bold' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Sales:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{CCD19EF3-976C-496E-8816-8AE9A670CE97}' />
+    </worksheet>
+    <worksheet name='Regional Gross Margin'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Nassau_Candy_Tableau' name='federated.13cr8ow1yt4iht1fcjp1107dnsgd' />
+          </datasources>
+          <datasource-dependencies datasource='federated.13cr8ow1yt4iht1fcjp1107dnsgd'>
+            <column caption='Gross Margin %' datatype='real' name='[Calculation_2072583711211520]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([Gross Profit]) / SUM([Sales])' />
+            </column>
+            <column datatype='string' name='[Division]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Gross Profit]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Product Name]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Sales]' role='measure' type='quantitative' />
+            <column-instance column='[Division]' derivation='None' name='[none:Division:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Product Name]' derivation='None' name='[none:Product Name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_2072583711211520]' derivation='User' name='[usr:Calculation_2072583711211520:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Region:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[usr:Calculation_2072583711211520:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Region:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Product Name:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[usr:Calculation_2072583711211520:qk]' field-type='quantitative' max='0.69999999999999996' min='0.59999999999999998' range-type='fixed' scope='cols' type='space' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[usr:Calculation_2072583711211520:qk]' value='p0.00%' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[usr:Calculation_2072583711211520:qk]' value='p0%' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[usr:Calculation_2072583711211520:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Region:nk]</rows>
+        <cols>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[usr:Calculation_2072583711211520:qk]</cols>
+      </table>
+      <simple-id uuid='{0E392367-8833-48D5-B52E-D1D97159E9C0}' />
+    </worksheet>
+    <worksheet name='Regional Gross Profit'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Nassau_Candy_Tableau' name='federated.13cr8ow1yt4iht1fcjp1107dnsgd' />
+          </datasources>
+          <datasource-dependencies datasource='federated.13cr8ow1yt4iht1fcjp1107dnsgd'>
+            <column datatype='string' name='[Division]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Gross Profit]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Product Name]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column-instance column='[Division]' derivation='None' name='[none:Division:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Product Name]' derivation='None' name='[none:Product Name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gross Profit]' derivation='Sum' name='[sum:Gross Profit:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Region:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Region:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Product Name:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]' value='n#,##0.00;-#,##0.00' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Region:nk]</rows>
+        <cols>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]</cols>
+      </table>
+      <simple-id uuid='{C7E3F48D-D7CE-42D4-B6C1-037224E43AB0}' />
+    </worksheet>
+    <worksheet name='Regional Revenue'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Nassau_Candy_Tableau' name='federated.13cr8ow1yt4iht1fcjp1107dnsgd' />
+          </datasources>
+          <datasource-dependencies datasource='federated.13cr8ow1yt4iht1fcjp1107dnsgd'>
+            <column datatype='string' name='[Division]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Gross Profit]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Product Name]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Sales]' role='measure' type='quantitative' />
+            <column-instance column='[Division]' derivation='None' name='[none:Division:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Product Name]' derivation='None' name='[none:Product Name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Sales]' derivation='Sum' name='[sum:Sales:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Region:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Sales:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Region:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Product Name:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Sales:qk]' value='n#,##0.00;-#,##0.00' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Region:nk]' />
+              <text column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Sales:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Region:nk]</rows>
+        <cols>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Sales:qk]</cols>
+      </table>
+      <simple-id uuid='{3CD38B47-70E3-4669-B3F1-8ADD1F46803A}' />
+    </worksheet>
+    <worksheet name='State Profitability'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#4e79a7' fontname='Benton Sans Book' fontsize='12'>TOP 10 STATES BY GROSS PROFIT</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Nassau_Candy_Tableau' name='federated.13cr8ow1yt4iht1fcjp1107dnsgd' />
+          </datasources>
+          <datasource-dependencies datasource='federated.13cr8ow1yt4iht1fcjp1107dnsgd'>
+            <column datatype='string' name='[Division]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Gross Profit]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Product Name]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column datatype='string' name='[State/Province]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[Division]' derivation='None' name='[none:Division:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Product Name]' derivation='None' name='[none:Product Name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[State/Province]' derivation='None' name='[none:State/Province:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gross Profit]' derivation='Sum' name='[sum:Gross Profit:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:State/Province:nk]'>
+            <groupfilter count='10' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='SUM([Gross Profit])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:State/Province:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:State/Province:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:State/Province:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Region:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Product Name:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]' value='n#,##0,.00K;-#,##0,.00K' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-color' value='#d9a441' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:State/Province:nk]</rows>
+        <cols>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]</cols>
+      </table>
+      <simple-id uuid='{4E2F5070-3F96-4F6D-9CB2-CF69520FF46D}' />
+    </worksheet>
+    <worksheet name='Top 10 Products by Gross Profit'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Nassau_Candy_Tableau' name='federated.13cr8ow1yt4iht1fcjp1107dnsgd' />
+          </datasources>
+          <datasource-dependencies datasource='federated.13cr8ow1yt4iht1fcjp1107dnsgd'>
+            <column datatype='string' name='[Division]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Gross Profit]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Product Name]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column-instance column='[Division]' derivation='None' name='[none:Division:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Product Name]' derivation='None' name='[none:Product Name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gross Profit]' derivation='Sum' name='[sum:Gross Profit:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <manual-sort column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Product Name:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;Wonka Bar -Scrumdiddlyumptious&quot;</bucket>
+              <bucket>&quot;Wonka Bar - Triple Dazzle Caramel&quot;</bucket>
+              <bucket>&quot;Wonka Bar - Milk Chocolate&quot;</bucket>
+              <bucket>&quot;Wonka Bar - Nutty Crunch Surprise&quot;</bucket>
+              <bucket>&quot;Wonka Bar - Fudge Mallows&quot;</bucket>
+              <bucket>&quot;Lickable Wallpaper&quot;</bucket>
+              <bucket>&quot;Wonka Gum&quot;</bucket>
+              <bucket>&quot;Everlasting Gobstopper&quot;</bucket>
+              <bucket>&quot;Kazookles&quot;</bucket>
+              <bucket>&quot;Hair Toffee&quot;</bucket>
+              <bucket>&quot;Fizzy Lifting Drinks&quot;</bucket>
+              <bucket>&quot;Laffy Taffy&quot;</bucket>
+              <bucket>&quot;SweeTARTS&quot;</bucket>
+              <bucket>&quot;Nerds&quot;</bucket>
+              <bucket>&quot;Fun Dip&quot;</bucket>
+              <bucket>%all%</bucket>
+            </dictionary>
+          </manual-sort>
+          <slices>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Product Name:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]</column>
+            <column>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Region:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]' value='n#,##0.00;-#,##0.00' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Product Name:nk]</rows>
+        <cols>[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]</cols>
+      </table>
+      <simple-id uuid='{D5F10D89-6EBE-4965-BB2E-A4674B78F547}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='01 - Profitability Overview'>
+      <style>
+        <style-rule element='dash-text'>
+          <format attr='text-align' id='dash-text_17' value='center' />
+          <format attr='vertical-align' id='dash-text_17' value='auto' />
+        </style-rule>
+      </style>
+      <size sizing-mode='automatic' />
+      <datasources>
+        <datasource caption='Nassau_Candy_Tableau' name='federated.13cr8ow1yt4iht1fcjp1107dnsgd' />
+      </datasources>
+      <datasource-dependencies datasource='federated.13cr8ow1yt4iht1fcjp1107dnsgd'>
+        <column datatype='string' name='[Division]' role='dimension' type='nominal' />
+        <column datatype='string' name='[Product Name]' role='dimension' type='nominal' />
+        <column-instance column='[Division]' derivation='None' name='[none:Division:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Product Name]' derivation='None' name='[none:Product Name:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98352' id='14' param='horz' type-v2='layout-flow' w='99034' x='483' y='824'>
+            <zone h='98352' id='11' param='horz' type-v2='layout-flow' w='99034' x='483' y='824'>
+              <zone h='98352' id='3' layout-strategy-id='distribute-evenly' param='horz' type-v2='layout-flow' w='99034' x='483' y='824' />
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+            <format attr='background-color' value='#ffaaff' />
+          </zone-style>
+        </zone>
+        <zone h='10402' id='6' name='KPI - Gross Profit' w='21485' x='483' y='12152' />
+        <zone h='10711' id='7' name='KPI - Gross Margin' w='21243' x='21304' y='824' />
+        <zone h='9784' id='8' name='KPI - Products' w='14001' x='21666' y='10814' />
+        <zone h='10093' id='5' name='KPI - Total Revenue' w='21304' x='483' y='824' />
+        <zone h='40706' id='9' name='Top 10 Products by Gross Profit' w='51083' x='333' y='54118'>
+          <layout-cache minwidth='260' type-h='fixed' type-w='scalable' />
+        </zone>
+        <zone h='49846' id='12' name='Gross Margin vs Gross Profit' w='49004' x='50211' y='15860'>
+          <layout-cache minwidth='169' type-h='fixed' type-w='scalable' />
+        </zone>
+        <zone fixed-size='138' h='10917' id='16' is-fixed='true' name='Gross Margin vs Gross Profit' pane-specification-id='0' param='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]' type-v2='color' w='11708' x='68256' y='38002'>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='background-color' value='#f3f5f7' />
+          </zone-style>
+        </zone>
+        <zone forceUpdate='true' h='15139' id='17' type-v2='text' w='56427' x='42728' y='927'>
+          <formatted-text>
+            <run bold='true' fontcolor='#4e79a7' fontname='Arial' fontsize='18'>Nassau Candy Distributor</run>
+            <run>Æ&#10;</run>
+            <run bold='true' fontcolor='#4e79a7' fontname='Arial' fontsize='18'>PROFITABILITY OVERVIEW</run>
+            <run>Æ&#10;</run>
+            <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='15' italic='true'>Product performance, revenue contribution and gross margin analysis | 2024–2025</run>
+          </formatted-text>
+        </zone>
+        <zone h='34398' id='18' name='State Profitability' w='47978' x='51418' y='64882'>
+          <layout-cache minwidth='220' type-h='fixed' type-w='scalable' />
+        </zone>
+        <zone h='27294' id='19' name='Regional Gross Margin' w='45250' x='1750' y='22235'>
+          <layout-cache minwidth='180' type-h='fixed' type-w='scalable' />
+        </zone>
+        <zone h='14109' id='20' name='Top 10 Products by Gross Profit' param='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]' type-v2='filter' values='database' w='13337' x='34943' y='45005'>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='background-color' value='#f3f5f7' />
+          </zone-style>
+        </zone>
+        <zone h='28012' id='21' name='Top 10 Products by Gross Profit' param='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Product Name:nk]' type-v2='filter' values='database' w='9656' x='55643' y='28321'>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='background-color' value='#f3f5f7' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1700' minheight='1700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='39' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98352' id='38' param='vert' type-v2='layout-flow' w='99034' x='483' y='824'>
+                <zone fixed-size='80' h='10093' id='5' is-fixed='true' name='KPI - Total Revenue' w='21304' x='483' y='824'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='85' h='10711' id='7' is-fixed='true' name='KPI - Gross Margin' w='21243' x='21304' y='824'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='15139' id='17' type-v2='text' w='56427' x='42728' y='927'>
+                  <formatted-text>
+                    <run bold='true' fontcolor='#4e79a7' fontname='Arial' fontsize='18'>Nassau Candy Distributor</run>
+                    <run>Æ&#10;</run>
+                    <run bold='true' fontcolor='#4e79a7' fontname='Arial' fontsize='18'>PROFITABILITY OVERVIEW</run>
+                    <run>Æ&#10;</run>
+                    <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='15' italic='true'>Product performance, revenue contribution and gross margin analysis | 2024–2025</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='78' h='9784' id='8' is-fixed='true' name='KPI - Products' w='14001' x='21666' y='10814'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='83' h='10402' id='6' is-fixed='true' name='KPI - Gross Profit' w='21485' x='483' y='12152'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='49846' id='12' is-fixed='true' name='Gross Margin vs Gross Profit' w='49004' x='50211' y='15860'>
+                  <layout-cache minwidth='169' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='138' h='10917' id='16' name='Gross Margin vs Gross Profit' pane-specification-id='0' param='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]' type-v2='color' w='11708' x='68256' y='38002'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#f3f5f7' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='218' h='27294' id='19' is-fixed='true' name='Regional Gross Margin' w='45250' x='1750' y='22235'>
+                  <layout-cache minwidth='180' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='14109' id='20' mode='checkdropdown' name='Top 10 Products by Gross Profit' param='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]' type-v2='filter' values='database' w='13337' x='34943' y='45005'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#f3f5f7' />
+                  </zone-style>
+                </zone>
+                <zone h='28012' id='21' mode='checkdropdown' name='Top 10 Products by Gross Profit' param='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Product Name:nk]' type-v2='filter' values='database' w='9656' x='55643' y='28321'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#f3f5f7' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='40706' id='9' is-fixed='true' name='Top 10 Products by Gross Profit' w='51083' x='333' y='54118'>
+                  <layout-cache minwidth='260' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='275' h='34398' id='18' is-fixed='true' name='State Profitability' w='47978' x='51418' y='64882'>
+                  <layout-cache minwidth='220' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+                <format attr='background-color' value='#ffaaff' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{DE669BE0-7937-4925-95F1-408084886271}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='02 - Division &amp; Regional Performance'>
+      <style />
+      <size sizing-mode='automatic' />
+      <datasources>
+        <datasource caption='Nassau_Candy_Tableau' name='federated.13cr8ow1yt4iht1fcjp1107dnsgd' />
+      </datasources>
+      <datasource-dependencies datasource='federated.13cr8ow1yt4iht1fcjp1107dnsgd'>
+        <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+        <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='91663' id='18' param='horz' type-v2='layout-flow' w='99034' x='483' y='7513'>
+            <zone h='91663' id='14' param='horz' type-v2='layout-flow' w='99034' x='483' y='7513'>
+              <zone h='91663' id='7' param='horz' type-v2='layout-flow' w='99034' x='483' y='7513'>
+                <zone h='91663' id='5' type-v2='layout-basic' w='99034' x='483' y='7513'>
+                  <zone h='31643' id='3' name='Division Revenue' w='49507' x='483' y='7513'>
+                    <zone-style>
+                      <format attr='border-color' value='#444444' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='30489' id='9' name='Division Gross Profit' w='49527' x='49990' y='7513'>
+                    <zone-style>
+                      <format attr='border-color' value='#444444' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='29677' id='10' name='Division Gross Margin' w='49507' x='483' y='39156'>
+                    <zone-style>
+                      <format attr='border-color' value='#444444' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='38105' id='11' name='Division Performance Summary' w='49527' x='49990' y='38002'>
+                    <zone-style>
+                      <format attr='border-color' value='#444444' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='30343' id='12' name='Regional Revenue' w='49507' x='483' y='68833'>
+                    <zone-style>
+                      <format attr='border-color' value='#444444' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='23069' id='16' name='Regional Gross Profit' w='49527' x='49990' y='76107'>
+                    <zone-style>
+                      <format attr='border-color' value='#444444' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                </zone>
+              </zone>
+            </zone>
+          </zone>
+          <zone forceUpdate='true' h='6689' id='20' type-v2='text' w='99034' x='483' y='824'>
+            <formatted-text>
+              <run bold='true' fontalignment='1' fontcolor='#4e79a7' fontname='Arial' fontsize='18'>DIVISION &amp; REGIONAL PERFORMANCE</run>
+              <run fontalignment='1'>Æ&#10;</run>
+              <run fontalignment='1' fontname='Arial' fontsize='10'>Financial contribution, margin efficiency and geographic performance analysis</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+            <format attr='background-color' value='#ffaaff' />
+          </zone-style>
+        </zone>
+        <zone h='9990' id='8' name='Division Revenue' pane-specification-id='0' param='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]' type-v2='color' w='11648' x='74532' y='21112' />
+        <zone h='11740' id='15' name='Regional Revenue' pane-specification-id='0' param='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Region:nk]' type-v2='color' w='11708' x='71394' y='60865'>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='background-color' value='#f3f5f7' />
+          </zone-style>
+        </zone>
+        <zone h='15757' id='19' name='Regional Revenue' param='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Region:nk]' type-v2='filter' values='database' w='14001' x='55643' y='47786'>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='background-color' value='#f3f5f7' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1750' minheight='1750' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='38' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98352' id='37' param='vert' type-v2='layout-flow' w='99034' x='483' y='824'>
+                <zone forceUpdate='true' h='6689' id='20' type-v2='text' w='99034' x='483' y='824'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#4e79a7' fontname='Arial' fontsize='18'>DIVISION &amp; REGIONAL PERFORMANCE</run>
+                    <run fontalignment='1'>Æ&#10;</run>
+                    <run fontalignment='1' fontname='Arial' fontsize='10'>Financial contribution, margin efficiency and geographic performance analysis</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='245' h='31643' id='3' is-fixed='true' name='Division Revenue' w='49507' x='483' y='7513'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='9990' id='8' name='Division Revenue' pane-specification-id='0' param='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]' type-v2='color' w='11648' x='74532' y='21112'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='236' h='30489' id='9' is-fixed='true' name='Division Gross Profit' w='49527' x='49990' y='7513'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='38105' id='11' is-fixed='true' name='Division Performance Summary' w='49527' x='49990' y='38002'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='230' h='29677' id='10' is-fixed='true' name='Division Gross Margin' w='49507' x='483' y='39156'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='15757' id='19' mode='checkdropdown' name='Regional Revenue' param='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Region:nk]' type-v2='filter' values='database' w='14001' x='55643' y='47786'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#f3f5f7' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='234' h='30343' id='12' is-fixed='true' name='Regional Revenue' w='49507' x='483' y='68833'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='11740' id='15' name='Regional Revenue' pane-specification-id='0' param='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Region:nk]' type-v2='color' w='11708' x='71394' y='60865'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#f3f5f7' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='176' h='23069' id='16' is-fixed='true' name='Regional Gross Profit' w='49527' x='49990' y='76107'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+                <format attr='background-color' value='#ffaaff' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{219652C9-46D7-4C98-BCD2-A335389B2E88}' />
+    </dashboard>
+    <dashboard name='Story 1' type='storyboard'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#4e79a7' fontname='Benton Sans Book'>Nassau Candy Distributors </run>
+            <run fontalignment='1'>Æ&#10;</run>
+            <run fontalignment='1' fontcolor='#b6992d' fontname='Benton Sans Book'>Profitability Analysis | Business Performance &amp; Insights</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style />
+      <size sizing-mode='automatic' />
+      <zones>
+        <zone h='100000' id='2' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98352' id='1' param='vert' removable='false' type-v2='layout-flow' w='99034' x='483' y='824'>
+            <zone h='10402' id='4' is-fixed='true' paired-zone-id='5' removable='false' type-v2='flipboard-nav' w='99034' x='483' y='824' />
+            <zone h='87950' id='5' paired-zone-id='4' removable='false' type-v2='flipboard' w='99034' x='483' y='11226'>
+              <flipboard active-id='3' nav-type='caption' show-nav-arrows='true'>
+                <story-points>
+                  <story-point caption='01 – Executive Overview &amp; Product Profitability' captured-sheet='01 - Profitability Overview' id='1' />
+                  <story-point caption='02 – Division &amp; Regional Profitability Analysis' captured-sheet='02 - Division &amp; Regional Performance' id='2' />
+                  <story-point caption='Project-1 | Key Business Insights' captured-sheet='' id='3' />
+                </story-points>
+              </flipboard>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone flipboard-zone-id='5' forceUpdate='true' h='42872' id='6' story-point-id='3' type-v2='text' w='53813' x='33669' y='36108'>
+          <formatted-text>
+            <run bold='true' fontalignment='0' fontcolor='#000000' fontname='Benton Sans Book'>Key Business Insights</run>
+            <run fontalignment='0'>Æ&#10;</run>
+            <run fontalignment='0' fontcolor='#000000' fontname='Benton Sans Book'>- Identify the products generating the highest profitability.</run>
+            <run fontalignment='0'>Æ&#10;</run>
+            <run fontalignment='0' fontcolor='#000000' fontname='Benton Sans Book'>- Compare profitability across business divisions.</run>
+            <run fontalignment='0'>Æ&#10;</run>
+            <run fontalignment='0' fontcolor='#000000' fontname='Benton Sans Book'>- Evaluate regional and state-level performance.</run>
+            <run fontalignment='0'>Æ&#10;</run>
+            <run fontalignment='0' fontcolor='#000000' fontname='Benton Sans Book'>- Identify areas requiring pricing, cost-control, and operational improvements.</run>
+          </formatted-text>
+        </zone>
+      </zones>
+      <simple-id uuid='{A52626F2-CB12-41DD-B022-71EB0A9C86FF}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' name='KPI - Total Revenue'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{878CA49F-4036-47DA-AADB-6B6022BA070B}' />
+    </window>
+    <window class='worksheet' name='KPI - Gross Profit'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{12C70CA3-1C79-489D-984E-D336A614ED0E}' />
+    </window>
+    <window class='worksheet' name='KPI - Gross Margin'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{439F6BE4-F767-47AA-B801-2017D5C66CF6}' />
+    </window>
+    <window class='worksheet' name='KPI - Products'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{A8F317D3-2EBA-4B3B-A5F0-AC7C2F8518CD}' />
+    </window>
+    <window class='worksheet' name='Top 10 Products by Gross Profit'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Product Name:nk]' type='filter' />
+            <card param='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]' type='filter' />
+            <card pane-specification-id='0' param='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{F24CC9CA-9F25-4182-AE73-D5C6FC5ABC4E}' />
+    </window>
+    <window class='worksheet' maximized='true' name='Gross Margin vs Gross Profit'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[sum:Gross Profit:qk]' type='size' />
+            <card pane-specification-id='0' param='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{825D9BA8-F467-4FE9-914E-C0EDDEE09347}' />
+    </window>
+    <window class='worksheet' name='Division Revenue'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{E3B0E9BC-C293-4A9F-A1C2-4031CDEEC1F5}' />
+    </window>
+    <window class='worksheet' name='Division Gross Profit'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{4AF1A3AC-3095-4A71-BD51-5EC5C2B31D50}' />
+    </window>
+    <window class='worksheet' name='Division Gross Margin'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Division:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{D6C77D4D-5ED2-43AA-95C8-C3C2E615DFB9}' />
+    </window>
+    <window class='worksheet' name='Division Performance Summary'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='fit-height' />
+      </viewpoint>
+      <simple-id uuid='{B6684747-C852-4167-9CCE-006E6CEF56E7}' />
+    </window>
+    <window class='worksheet' name='Regional Revenue'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.13cr8ow1yt4iht1fcjp1107dnsgd].[none:Region:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{64BEFE79-162E-4E07-A6CB-7ED4831E1932}' />
+    </window>
+    <window class='worksheet' name='Regional Gross Profit'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{E423AFEE-6A96-418F-8D31-0802F5163CE3}' />
+    </window>
+    <window class='worksheet' name='Regional Gross Margin'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{48DD0BD0-BF75-4E91-9FBF-E63DC743312A}' />
+    </window>
+    <window class='worksheet' name='State Profitability'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{2EC832E7-3867-40AB-9B24-B79325BD5FB0}' />
+    </window>
+    <window class='dashboard' name='01 - Profitability Overview'>
+      <viewpoints>
+        <viewpoint name='Gross Margin vs Gross Profit'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI - Gross Margin'>
+          <zoom type='fit-width' />
+        </viewpoint>
+        <viewpoint name='KPI - Gross Profit'>
+          <zoom type='fit-width' />
+        </viewpoint>
+        <viewpoint name='KPI - Products'>
+          <zoom type='fit-width' />
+        </viewpoint>
+        <viewpoint name='KPI - Total Revenue'>
+          <zoom type='fit-width' />
+        </viewpoint>
+        <viewpoint name='Regional Gross Margin' />
+        <viewpoint name='State Profitability'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Top 10 Products by Gross Profit'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='4' />
+      <simple-id uuid='{42918413-9163-45B8-A1D6-37B5B7C3B353}' />
+    </window>
+    <window class='dashboard' name='02 - Division &amp; Regional Performance'>
+      <viewpoints>
+        <viewpoint name='Division Gross Margin'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Division Gross Profit'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Division Performance Summary'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Division Revenue'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Regional Gross Profit' />
+        <viewpoint name='Regional Revenue'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{6C5BD3F3-C92E-4DDE-88C0-054D931743F1}' />
+    </window>
+    <window class='dashboard' name='Story 1'>
+      <viewpoints />
+      <active id='-1' />
+      <simple-id uuid='{486847C9-C2F3-46A2-9891-4B32BDD7D95B}' />
+    </window>
+  </windows>
+</workbook>
